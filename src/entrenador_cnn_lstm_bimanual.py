@@ -1,11 +1,7 @@
-# =========================================
-# IMPORTS
-# =========================================
 import os
 import random
 import joblib
 import numpy as np
-
 import torch
 import torch.nn as nn
 
@@ -25,9 +21,6 @@ from sklearn.metrics import (
 
 import matplotlib.pyplot as plt
 
-# =========================================
-# CONFIGURACIÓN
-# =========================================
 DATA_DIR = "data_cnn_lstm_bimano"
 MODELS_DIR = "models"
 
@@ -267,9 +260,6 @@ class CNN1D_LSTM(nn.Module):
 
         return self.fc(x)
 
-# =========================================
-# DEVICE
-# =========================================
 device = torch.device(
     "cuda" if torch.cuda.is_available()
     else "cpu"
@@ -322,9 +312,6 @@ val_accuracies = []
 # =========================================
 for epoch in range(1, EPOCHS + 1):
 
-    # =====================================
-    # TRAIN
-    # =====================================
     model.train()
 
     total_loss = 0.0
@@ -453,21 +440,15 @@ for epoch in range(1, EPOCHS + 1):
             print("\n✖ Early stopping.")
             break
 
-# =========================================
-# FINAL
-# =========================================
 print(
-    "\n✓ Entrenamiento finalizado."
+    "\n[+] Entrenamiento finalizado."
 )
 
 print(
     f"Mejor val_acc: {best_val_acc:.4f}"
 )
 
-# =========================================
-# EVALUACIÓN FINAL
-# =========================================
-print("\n📊 Evaluación final...")
+print("\n Evaluación final...")
 
 model.load_state_dict(
     torch.load(MODEL_PATH)
