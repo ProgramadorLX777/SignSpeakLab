@@ -1,5 +1,3 @@
-# bus_eventos.py
-
 class BusEventos:
     def __init__(self):
         self.suscriptores = {}
