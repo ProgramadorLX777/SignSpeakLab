@@ -1,0 +1,7 @@
+Observaciones 04/06/2026:
+
+- El sistema al ejecutarse la primera vez, se pegó y apareció el mensaje de: "Frame ignorado"
+- Al principio se demoró como 1 minuto en ejecutarse, sin mostrar info general
+- Las señas aún se confunden y muestran señas que no son, MEJORAR PRECISIÓN.
+- Algunas veces, el grabador se ralentiza y graba los frames lentos 
+- Investigar si se debe corregir que la cuenta regresiav 3.2.1 debe ser lenta o con FPS bajos como el actual.
